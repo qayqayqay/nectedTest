@@ -3,20 +3,21 @@
  "category": "simpleRule",
  "data": {
   "createdAt": "2025-06-09T13:20:00.558Z",
-  "updatedAt": "2026-02-17T13:39:55.28177Z",
+  "updatedAt": "2026-03-11T12:04:01.7561Z",
   "isDeleted": false,
-  "testedAt": "2026-02-09T09:22:24.341Z",
-  "publishedAt": "2026-02-09T09:22:30.624Z",
+  "testedAt": "2026-03-11T12:03:50.316Z",
+  "publishedAt": "2026-03-11T12:04:01.742Z",
   "entityId": "3916aef5-b551-4cc7-bb95-3070ec737bc3",
-  "version": "draft",
+  "version": "0.40",
   "name": "TEST RULE",
-  "commitId": "commit-fc9ab2f2-078f-412c-a542-62aecae9ceed",
-  "status": "draft",
-  "lastVersion": "0.30",
-  "isLive": false,
+  "commitId": "commit-3200075d-dd5f-4c0b-be06-4bc2217da752",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
   "commitInfo": {
    "title": "Forked from 0.30",
-   "timeStamp": "2026-02-12T10:43:03.852817834Z"
+   "description": "test",
+   "timeStamp": "2026-03-11T12:04:01.74Z"
   },
   "customInput": {
    "int": {
@@ -100,43 +101,17 @@
    },
    "else": {
     "outputData": {
-     "idx": {
- "name": "idx",
- "dataType": "numeric",
- "returnType": "",
- "value": null,
- "next": "",
- "executedValue": 0,
- "attribute": "int",
- "source": "customInput",
- "schemaId": ""
-}
+     
     },
     "actionNode": {
      
     },
-    "firstOutputData": "idx",
+    "firstOutputData": "",
     "firstActionNode": ""
    }
   },
   "conditions": {
    "nodes": {
-    "c_1cIpHF": {
- "value": null,
- "sourceType": "",
- "name": "",
- "operator": "",
- "dataType": "",
- "nodeType": "excelCondition",
- "attribute": "",
- "query": "1===1",
- "parent": "rule_01",
- "children": null,
- "leftNode": null,
- "rightNode": null,
- "siblingIndex": 3,
- "returnType": ""
-},
     "c_GHk2Je": {
  "value": null,
  "sourceType": "",
@@ -174,7 +149,7 @@
  "returnType": ""
 },
     "rhs_eOoUvx": {
- "value": "",
+ "value": 123,
  "sourceType": "",
  "name": "",
  "operator": "",
@@ -201,8 +176,7 @@
  "parent": "",
  "children": [
   "rule_02",
-  "c_GHk2Je",
-  "c_1cIpHF"
+  "c_GHk2Je"
  ],
  "leftNode": null,
  "rightNode": null,
