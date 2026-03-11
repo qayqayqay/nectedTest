@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "postgres",
+ "data": {
+  "createdAt": "2025-06-09T13:11:11.859Z",
+  "updatedAt": "2025-06-09T13:13:39.471923Z",
+  "isDeleted": false,
+  "entityId": "2b391d82-c46c-4336-a0d2-8d2cf7bfea5b",
+  "name": "GCP postgres",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}
