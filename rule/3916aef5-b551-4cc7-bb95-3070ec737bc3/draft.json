@@ -3,21 +3,26 @@
  "category": "simpleRule",
  "data": {
   "createdAt": "2025-06-09T13:20:00.558Z",
-  "updatedAt": "2026-03-11T12:04:01.7561Z",
+  "updatedAt": "2026-03-11T13:24:37.223881Z",
   "isDeleted": false,
-  "testedAt": "2026-03-11T12:03:50.316Z",
+  "testedAt": "2026-03-11T13:24:27.923Z",
   "publishedAt": "2026-03-11T12:04:01.742Z",
   "entityId": "3916aef5-b551-4cc7-bb95-3070ec737bc3",
-  "version": "0.40",
+  "version": "draft",
   "name": "TEST RULE",
-  "commitId": "commit-3200075d-dd5f-4c0b-be06-4bc2217da752",
-  "status": "published",
-  "lastVersion": "draft",
-  "isLive": true,
+  "commitId": "commit-87648fd3-1867-4bf6-bfe2-faf9e71a6fab",
+  "status": "inreview",
+  "lastVersion": "0.40",
+  "isLive": false,
   "commitInfo": {
-   "title": "Forked from 0.30",
-   "description": "test",
-   "timeStamp": "2026-03-11T12:04:01.74Z"
+   "title": "Forked from 0.40",
+   "approvers": [
+    {
+     "hasApproved": false,
+     "createdAt": "2026-03-11T13:24:37.224Z"
+    }
+   ],
+   "timeStamp": "2026-03-11T13:24:37.224Z"
   },
   "customInput": {
    "int": {
@@ -75,19 +80,8 @@
  "dataType": "excelFormula",
  "returnType": "number",
  "value": "SUM({{.customInput.int}} + 1)",
- "next": "key_name_2",
- "executedValue": 1,
- "attribute": "",
- "source": "",
- "schemaId": ""
-},
-     "key_name_2": {
- "name": "key_name_2",
- "dataType": "boolean",
- "returnType": "boolean",
- "value": false,
  "next": "",
- "executedValue": false,
+ "executedValue": 1,
  "attribute": "",
  "source": "",
  "schemaId": ""
@@ -149,7 +143,7 @@
  "returnType": ""
 },
     "rhs_eOoUvx": {
- "value": 123,
+ "value": 343,
  "sourceType": "",
  "name": "",
  "operator": "",

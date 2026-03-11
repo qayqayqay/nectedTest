@@ -3,15 +3,15 @@
  "category": "decisionTable",
  "data": {
   "createdAt": "2025-05-30T08:32:16.116Z",
-  "updatedAt": "2026-02-17T13:41:15.661834Z",
+  "updatedAt": "2026-03-11T12:07:03.011088Z",
   "isDeleted": false,
-  "testedAt": "2026-02-09T07:23:43.442Z",
+  "testedAt": "2026-03-11T12:07:03.01Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "b319b011-f163-48da-8bb7-544a66703879",
   "version": "draft",
   "name": "Credit Limit Age Rule",
   "commitId": "commit-0cfd8c0f-fb90-4d19-8a80-c7826110b611",
-  "status": "draft",
+  "status": "tested",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
@@ -1011,7 +1011,7 @@
  "value": "",
  "sourceType": "",
  "name": "",
- "operator": "gt",
+ "operator": "any",
  "dataType": "numeric",
  "nodeType": "condition",
  "attribute": "",
@@ -1021,9 +1021,7 @@
  "leftNode": [
   "rule_lzb2c3notvnjd7fqcfa"
  ],
- "rightNode": [
-  "rule_lzb2ckaxv8fwy3mtg6"
- ],
+ "rightNode": [],
  "siblingIndex": 1,
  "returnType": ""
 },
@@ -1098,22 +1096,6 @@
  "rightNode": null,
  "siblingIndex": 1,
  "returnType": ""
-},
-    "rule_lzb2ckaxv8fwy3mtg6": {
- "value": 500,
- "sourceType": "",
- "name": "",
- "operator": "",
- "dataType": "numeric",
- "nodeType": "constant",
- "attribute": "",
- "query": "",
- "parent": "rule_lzb2c3npohoim4npj6s",
- "children": null,
- "leftNode": null,
- "rightNode": null,
- "siblingIndex": 1,
- "returnType": ""
 }
    },
    "startNode": ""
@@ -1153,27 +1135,16 @@
    "styles": null
   },
   "isDemo": false,
-  "warnings": [],
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
   "schemaVersion": "0.1.1"
  },
  "dependencies": [
   {
    "isDeleted": false,
-   "createdAt": "2025-05-30T08:32:16.124592Z",
-   "updatedAt": "2026-02-17T13:41:15.668747Z",
-   "entityCommitId": "commit-0cfd8c0f-fb90-4d19-8a80-c7826110b611",
-   "entityType": "rule",
-   "entityId": "b319b011-f163-48da-8bb7-544a66703879",
-   "entityVersion": "draft",
-   "entityNodeId": "dataSet",
-   "dependencyType": "dataSet",
-   "dependencyId": "0b7fc64e-3061-4642-807c-2a16a771b6e9",
-   "dependencyVersion": "draft"
-  },
-  {
-   "isDeleted": false,
    "createdAt": "2025-05-30T08:32:16.123027Z",
-   "updatedAt": "2026-02-17T13:41:15.667821Z",
+   "updatedAt": "2026-03-11T12:06:55.129434Z",
    "entityCommitId": "commit-0cfd8c0f-fb90-4d19-8a80-c7826110b611",
    "entityType": "rule",
    "entityId": "b319b011-f163-48da-8bb7-544a66703879",
@@ -1182,6 +1153,19 @@
    "dependencyType": "connector",
    "dependencyId": "a44cab6f-bb5e-41a2-b7f7-10877634fd5a",
    "dependencyVersion": "live"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2025-05-30T08:32:16.124592Z",
+   "updatedAt": "2026-03-11T12:06:55.123831Z",
+   "entityCommitId": "commit-0cfd8c0f-fb90-4d19-8a80-c7826110b611",
+   "entityType": "rule",
+   "entityId": "b319b011-f163-48da-8bb7-544a66703879",
+   "entityVersion": "draft",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "0b7fc64e-3061-4642-807c-2a16a771b6e9",
+   "dependencyVersion": "draft"
   }
  ]
 }
